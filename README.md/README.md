@@ -1,4 +1,7 @@
 # Sweet & Sprinkle – Pick 'n' Mix Box Builder
+**Live Deployed Website:** [View Sweet & Sprinkle Live](https://ashax01.github.io/sweet-and-sprinkle/)  
+**GitHub Repository:** [View Source Code on GitHub](https://github.com/ashax01/sweet-and-sprinkle)
+
 
 Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop built for customers to freely choose and create custom treats. Users can browse nine classic sweet varieties, customise their mix in 50g steps up to 2kg, choose their packaging, and view a live price calculation and itemised order receipt.
 
