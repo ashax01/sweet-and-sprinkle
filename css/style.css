@@ -37,7 +37,7 @@ nav {
     align-items: center;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 1.2rem 2rem;
+     padding: 1.2rem 2rem;
 }
 
 nav .logo {
@@ -91,7 +91,7 @@ nav .nav-links a:hover {
 .hero-card h1 {
     font-size: 3.2rem;
     margin-bottom: 1.5rem;
-    color: var(--dark-text);
+     color: var(--dark-text);
 }
 
 .hero-description {
@@ -121,7 +121,7 @@ nav .nav-links a:hover {
 .builder-container {
     display: grid;
     grid-template-columns: 2fr 1fr; 
-    gap: 2rem;
+     gap: 2rem;
     max-width: 1200px;
     margin: 2rem auto;
     padding: 0 2rem;
@@ -232,4 +232,42 @@ a:focus-visible,
 input:focus-visible {
     outline: 3px solid var(--accent-blue);
     outline-offset: 2px;
+}
+
+
+
+/* Mobile layout improvements, user friendly 2 column sweet grid and compact hero title */
+@media (max-width: 600px) {
+    .hero-card,
+    .hero-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .hero-card h1,
+    .hero-section h1 {
+        font-size: 1.75rem;
+        line-height: 1.2;
+        max-width: 14ch;
+         margin: 0 auto 0.75rem auto;
+    }
+
+    .sweets-grid,
+    .mix-grid {
+        display: grid;
+         grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+
+    .sweet-card {
+        padding: 0.75rem;
+    }
+
+    .sweet-card h3 {
+        font-size: 1rem;
+    }
+
+    .sweet-card img {
+        max-height: 110px;
+        object-fit: cover;
+    }
 }
