@@ -8,8 +8,14 @@ const isPlus = this.classList.contains('plus');
         // Update individual sweet weight on its card
         const cardQtyDisplay = document.getElementById('qty-' + sweetType);
         let currentSweetWeight = parseInt(cardQtyDisplay.innerText);
+        const limitMessage = document.getElementById('limit-message');
+        limitMessage.innerText = "";
 
         if (isPlus) {
+            if (totalWeight + 50 > 2000) {
+                limitMessage.innerText = "Maximum box weight is 2,000g! Remove a scoop to add more.";
+                return;
+            }
             currentSweetWeight += 50;
             totalWeight += 50;
         } else if (currentSweetWeight > 0) {
@@ -47,7 +53,9 @@ const isPlus = this.classList.contains('plus');
 
         console.log("Sweet clicked:", sweetType, "Add 50g?:", isPlus);
     });
-    // Handle the Confirm Mix button click
+});
+
+// Handle the Confirm Mix button click
 const submitBtn = document.getElementById('btn-submit-order');
 
 submitBtn.addEventListener('click', function() {
@@ -57,14 +65,23 @@ submitBtn.addEventListener('click', function() {
     const selectedPackaging = document.querySelector('input[name="packaging"]:checked').value;
     console.log("Order submitted. Weight:", totalWeight, "Packaging:", selectedPackaging);
 
-    // Stop  user if their box is empty
+    // Stop user if their box is empty
     if (totalWeight === 0) {
         confirmationBox.style.color = "red";
         confirmationBox.innerText = "Please add at least 50g of sweets first!";
     } else {
-        confirmationBox.style.color = "#5141ff";
-        confirmationBox.innerText = "Mix confirmed! " + totalWeight + "g in a " + selectedPackaging + " for £" + totalPrice.toFixed(2) + ".";
-    }
-});
+        // Gather each chosen sweet and its weight
+        let sweetList = "";
+        const sweetCards = document.querySelectorAll('.sweet-card');
+        sweetCards.forEach(card => {
+            const name = card.querySelector('h3').innerText;
+            const weight = parseInt(card.querySelector('.qty-display').innerText);
+            if (weight > 0) {
+                sweetList += "• " + name + ": " + weight + "g\n";
+            }
+        });
 
+        confirmationBox.style.color = "#5141ff";
+        confirmationBox.innerText = "Mix confirmed!\n" + sweetList + "Packaging: " + selectedPackaging + "\nTotal Weight: " + totalWeight + "g\nTotal Price: £" + totalPrice.toFixed(2);
+    }
 });
