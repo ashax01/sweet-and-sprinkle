@@ -3,8 +3,8 @@ let totalPrice = 0.00;
 const qtyButtons= document.querySelectorAll('.btn-qty');
 qtyButtons.forEach(button => {
     button.addEventListener('click', function() {
-const sweetType = this.getAttribute('data-sweet');
-const isPlus = this.classList.contains('plus');
+ const sweetType = this.getAttribute('data-sweet');
+  const isPlus = this.classList.contains('plus');
         // Update individual sweet weight on its card
         const cardQtyDisplay = document.getElementById('qty-' + sweetType);
         let currentSweetWeight = parseInt(cardQtyDisplay.innerText);
@@ -26,7 +26,7 @@ const isPlus = this.classList.contains('plus');
         // Update the single card's text on screen
         cardQtyDisplay.innerText = currentSweetWeight + "g";
 
-        // Calculate box price on total weight tiers, exact bundle deal at 300g/500g/1kg/2kg, plus 75p per extra 50g scoop
+        // Calculate box priced on total weight tiers, exact bundle deal at 300g/500g/1kg/2kg, plus 75p per extra 50g scoop
                 if (totalWeight === 0) {
             totalPrice = 0.00;
         } else if (totalWeight < 300) {
@@ -55,7 +55,7 @@ const isPlus = this.classList.contains('plus');
     });
 });
 
-// Handle the Confirm Mix button click
+// Handle the Confirm mix button click
 const submitBtn = document.getElementById('btn-submit-order');
 
 submitBtn.addEventListener('click', function() {
@@ -72,7 +72,7 @@ submitBtn.addEventListener('click', function() {
     } else {
         // Gather each chosen sweet and its weight
         let sweetList = "";
-        const sweetCards = document.querySelectorAll('.sweet-card');
+     const sweetCards = document.querySelectorAll('.sweet-card');
         sweetCards.forEach(card => {
             const name = card.querySelector('h3').innerText;
             const weight = parseInt(card.querySelector('.qty-display').innerText);
