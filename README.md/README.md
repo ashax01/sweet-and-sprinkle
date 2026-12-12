@@ -30,7 +30,7 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 
 * **Landing Page & Navigation (`index.html`):** Clean hero banner introducing Sweet & Sprinkle with a direct call-to-action button into the mix builder.
 * **Interactive Pick 'n' Mix Grid (`build.html`):** Nine sweet varieties arranged in a responsive 3x3 grid with circular icon badges and `+` / `-` buttons for 50g quantity steps.
-* **Live Weight & Proportional Price Calculator (`js/script.js`):** Updates individual card weights, total box weight (capped at 2000g), and running cost (`£4.00` for 300g, `£7.00` for 500g, `£13.00` for 1kg, `£26.00` for 2kg, plus 75p per 50g step in between).
+* **Live Weight & Proportional Price Calculator (`js/script.js`):** Updates individual card weights, total box weight (capped at 2000g), and running cost (`£4.00` for 300g, `£7.00` for 500g, `£13.00` for 1kg, `£26.00` for 2kg, plus 75p per 50g step in between them).
 * **Packaging Selector & Itemised Order Confirmation:** Validates that at least 50g is selected, reads the chosen radio button packaging option, and generates an itemised order summary on screen.
 * **Custom 404 Error Page (`404.html`):** Catches broken links and guides visitors safely back to the homepage.
 
@@ -57,6 +57,8 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 * **JavaScript (ES6):** DOM manipulation (`querySelectorAll`, `getElementById`), event listeners, loops, and conditional pricing logic.
 * **VS Code, Git & GitHub:** Code editing, version control, and GitHub Pages hosting.
 
+
+
 ## Testing & Bugs Fixed
 
 ### Manual & Responsive Testing
@@ -72,13 +74,18 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 
 ### Functional Testing Table
 
-| Feature Tested | Action Taken | Expected Result | Result |
-| :--- | :--- | :--- | :--- |
-| `+` / `-` Sweet Buttons | Click `+` and `-` across all 9 sweets | Adjusts weight in 50g steps; stops at 0g and 2000g | Pass |
-| Tiered Price Calculator | Test 50g, 300g, 350g, 500g, 1kg, and 2kg | Charges £4, £7, £13, £26 at tiers and +75p per 50g between | Pass |
-| Empty Box Validation | Click **Confirm Mix** at 0g | Displays red warning asking user to add 50g first | Pass |
-| Itemised Order Receipt | Select sweets + packaging and click **Confirm Mix** | Displays itemised sweet list, packaging, and total cost | Pass |
-| Mobile Responsiveness | Resize viewport below 768px in DevTools | Stacks sweet grid and order sidebar cleanly into 1 column | Pass |
+### Functional Testing Table
+
+| User Story / Feature Tested | Action Taken | Expected Result | Actual Result | Result |
+| :--- | :--- | :--- | :--- | :--- |
+| Empty Mix Validation | Click **Confirm Mix** at 0g | Displays red warning asking user to add at least 50g first | Red warning shown and order stopped | Pass |
+| Exact 2 kg (2,000g) Limit | Add sweets up to 2,000g and click **Confirm Mix** | Accepts exact 2,000g mix and confirms at £26.00 | Confirmed 2,000g order cleanly | Pass |
+| Exceeding 2 kg Limit | Reach 2,000g and click `+` again | Stops at 2,000g and displays clear limit warning | Blocked 2,050g scoop and showed limit message | Pass |
+| Multi-Sweet Itemised Receipt | Select Cola Bottles (150g), Fizzy Cherries (200g), and Window Box. then click **Confirm Mix** | Lists each sweet and weight, packaging, total weight (350g), and price (£4.75) | Displayed full itemised sweet list, packaging, weight, and price | Pass |
+| Reset Box Button | Add sweets and click **Reset Box** | Resets all sweet cards, total weight, price, and messages back to 0g / £0.00 | Everything reset to zero immediately | Pass |
+| Keyboard & Screen Reader Access | Tab through buttons and check `+` / `-` `aria-label` descriptions | Visible focus outline on buttons and clear sweet labels for each button | Focus outline visible and descriptive labels working | Pass |
+| Custom 404 Page Recovery | Open `404.html` and click **Back to Home** | Loads custom 404 page and returns cleanly to `index.html` | Returned to homepage cleanly | Pass |
+
 
 ### Validation & Lighthouse Checks
 
@@ -93,7 +100,7 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 1. Open the repository on GitHub (`ashax01/sweet-and-sprinkle`) and click **Settings**.
 2. Select **Pages** from the left-hand menu under **Code and Automation**.
 3. Under **Branch**, select **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Refresh the page after 1–2 minutes to access the live deployed URL (`https://github.io`).
+4. Refresh the page after 1–2 mins to access the live deployed URL (`https://github.io`).
 
 ### Running Locally in VS Code
 1. Clone or download the repository and open the folder in Visual Studio Code.
@@ -105,6 +112,6 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 * **Code Institute:** Course materials and Project 2 guidelines for HTML5, CSS3, and JavaScript DOM manipulation.
 * **W3Schools & MDN Web Docs:** Reference documentation for CSS Grid, Flexbox, media queries, and JavaScript event listeners.
 * **Stack Overflow:** Community troubleshooting examples for CSS grid alignment and DOM event handling.
-* **AI Study Tools:** Used as a learning aid to clarify JavaScript concepts and help debug layout and pricing logic issues.
+* **AI Study Tools:** Used as learning aid to clarify JavaScript concepts and help debug layout and pricing logic issues.
 
  
