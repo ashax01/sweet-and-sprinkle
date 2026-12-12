@@ -223,3 +223,13 @@ footer {
         grid-template-columns: 1fr; 
     }
 }
+
+
+
+/* Visible keyboard focus outline for theaccessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--accent-blue);
+    outline-offset: 2px;
+}
