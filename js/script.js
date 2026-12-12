@@ -85,3 +85,18 @@ submitBtn.addEventListener('click', function() {
         confirmationBox.innerText = "Mix confirmed!\n" + sweetList + "Packaging: " + selectedPackaging + "\nTotal Weight: " + totalWeight + "g\nTotal Price: £" + totalPrice.toFixed(2);
     }
 });
+
+// Handle reset box button click.
+  const resetBtn = document.getElementById('btn-reset-order');
+
+resetBtn.addEventListener('click', function() {
+    totalWeight = 0;
+    totalPrice = 0.00;
+ document.querySelectorAll('.qty-display').forEach(display => {
+        display.innerText = "0g";
+    });
+    document.getElementById('total-weight').innerText = "0g";
+    document.getElementById('total-price').innerText = "£0.00";
+    document.getElementById('limit-message').innerText = "";
+    document.getElementById('order-confirmation').innerText = "";
+});
