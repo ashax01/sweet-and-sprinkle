@@ -30,7 +30,7 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 
 * **Landing Page & Navigation (`index.html`):** Clean hero banner introducing Sweet & Sprinkle with a direct call-to-action button into the mix builder.
 * **Interactive Pick 'n' Mix Grid (`build.html`):** Nine sweet varieties arranged in a responsive 3x3 grid with circular icon badges and `+` / `-` buttons for 50g quantity steps.
-* **Live Weight & Proportional Price Calculator (`js/script.js`):** Updates individual card weights, total box weight (capped at 2000g), and running cost (`£4.00` for 300g, `£7.00` for 500g, `£13.00` for 1kg, `£26.00` for 2kg, plus 75p per 50g step in between them).
+* **Live Weight & Proportional Price Calculator (`js/script.js`)**: Updates individual card weights, total box weight (capped at 2000g), and running cost (`£4.00` for 300g, `£7.00` for 500g, `£13.00` for 1kg, `£26.00` for 2kg, plus 75p per 50g step in between them).
 * **Packaging Selector & Itemised Order Confirmation:** Validates that at least 50g is selected, reads the chosen radio button packaging option, and generates an itemised order summary on screen.
 * **Custom 404 Error Page (`404.html`):** Catches broken links and guides visitors safely back to the homepage.
 
@@ -45,7 +45,7 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 ## Design Choices
 
 * **Colour Scheme:**
-  * `#ff006f` (Vivid raspberry Pink) – Used for the brand logo, primary call-to-action buttons, and sidebar accent border.
+  * `#ff006f` (Vivid raspberry Pink) – Used for the brand logo, primary call-to action buttons, and sidebar accent border.
   * `#5141ff` (Electric Violet blue) – Used for navigation hover states, eyebrow subheadings, and confirmation text.
   * `#1a252f` (Dark Charcoal) – Used for body copy to maintain high contrast and readability against the `#fbfbfe` off-white background creating the flexibility for all.
 * **Responsive Layout:** Built with CSS Grid (`grid-template-columns: 2fr 1fr`) on desktop, automatically stacking into a single column below `768px` for mobile screens.
@@ -71,6 +71,15 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 * **Grid Alignment on 9th Card:** Fixed a misplaced closing `</div>` tag above the Foam Bananas card that caused it to stretch full-width outside the 3x3 grid.
 * **Hero Button Spacing:** Separated `.hero p` from `.hero h1` in `css/style.css` to add a `20px` bottom margin above the main call-to-action button.
 * **Proportional Pricing Tiers:** Updated the JavaScript pricing logic to add 75p per 50g between bundle weights and capped total box weight at 2000g.
+* **WCAG AA Colour Contrast:** During testing, the pink price pills and hero text had insufficient contrast against the background. Adjusted the text and background colour values to meet WCAG AA accessibility standards.
+* **Typography & Readability:** Updated the hero heading font from Fredoka to Poppins Extra-Bold and tightened the line-height and font-weight to improve visual hierarchy and readability across screen sizes.
+* **Mobile Navbar & 3x3 Grid Layout:** On narrow mobile viewports (`375px`), navigation links wrapped awkwardly and single-column sweet cards required excessive scrollings.   
+ Updated the `@media (max-width: 600px)` rules to stack the navbar cleanly and display a compact `3x3` sweet selection grid.
+* **Google Fonts Stylesheet URL & Duplicate `</head>` Tag:** Fixed an incomplete Google Fonts `<link>` path that prevented `Poppins` and `Nunito` from loading on mobile browsers, and removed a duplicate closing `</head>` tag for `index.html`.
+* **Mobile Browser CSS Caching on GitHub Pages:** Verified live stylesheet updates after pushing to GitHub Pages by testing with cache-busting query strings (`?v=...`) and private browsing tabs.
+
+
+
 
 ### Functional Testing Table
 
@@ -92,6 +101,9 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 * **W3C HTML & CSS Validators:** Checked `index.html`, `build.html`, and `css/style.css` for valid syntax and proper tag nesting.
 * **JavaScript (JSHint):** Checked `js/script.js` with ES6 enabled; zero critical errors found.
 * **Chrome Lighthouse Audit:** Checked Performance, Accessibility, Best Practices, and SEO across desktop and mobile views (high contrast `#1a252f` text and semantic landmarks ensure strong accessibility).
+**WCAG AA Colour Contrast Warnings**
+   * **Issue:** Chrome DevTools Lighthouse/Issues flagged insufficient contrast (`3.83:1`) for the original bright raspberry pink (`#ff006f`) on white backgrounds and on `.price-pill` badges (`3.47:1`).
+   * **Fix:** Darkened `--brand-pink` in `:root`  `#d6005d` (`4.58:1` contrast ratio) and updated `.price-pill` text to `#b8004f` to meet WCAG AA accessibility standards.
 
 
 ## Deployment

@@ -22,15 +22,11 @@ body {
     color: var(--dark-text);
     line-height: 1.6;
 }
-
 h1, h2, h3, nav .logo {
     font-family: 'Poppins', sans-serif;
     font-weight: 800;
     letter-spacing: -0.3px;
 }
-
-
-
 
 /* Main sticky top header menu */
 header {
@@ -101,7 +97,7 @@ nav .nav-links a:hover {
 
 .hero-card h1 {
     font-size: 3.2rem; 
-    font-weight: 700;
+    font-weight: 800;
     line-height: 1.15;
     margin-bottom: 1.5rem;
     color: var(--brand-pink);
@@ -244,7 +240,7 @@ footer {
 
 
 /* Mobile fluid scaling rule  stack panels vertically on phones */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
     .builder-container {
         grid-template-columns: 1fr; 
     }
@@ -297,6 +293,7 @@ input:focus-visible {
 
     .hero-card h1 {
         font-size: 1.85rem;
+        font-weight: 600;
         line-height: 1.2;
         margin-bottom: 1rem;
     }

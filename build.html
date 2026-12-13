@@ -2,19 +2,20 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Customise your pick and mix box at Sweet & Sprinkle">
-    <title>Mix Builder | Sweet & Sprinkle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Customise your pick and mix box at Sweet &amp; Sprinkle">
+    <title>Mix Builder | Sweet &amp; Sprinkle</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
+<!-- Google Fonts Poppins import snippet sourced from Google Fonts -->
     <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
+
     <header>
         <nav>
-            <a href="index.html" class="logo">Sweet & Sprinkle</a>
+            <a href="index.html" class="logo">Sweet &amp; Sprinkle</a>
             <div class="nav-links">
                 <a href="index.html">Home</a>
                 <a href="build.html">Build Your Pick 'n' Mix</a>
@@ -32,7 +33,7 @@
                 <!-- 1. Cola Bottles -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🥤</div>
-                     <h3>Cola Bottles</h3>
+                    <h3>Cola Bottles</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="cola" aria-label="Remove 50g of Cola Bottles">-</button>
@@ -44,7 +45,7 @@
                 <!-- 2. Rhubarb and Custard -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🍬</div>
-                     <h3>Rhubarb & Custard</h3>
+                    <h3>Rhubarb &amp; Custard</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="rhubarb" aria-label="Remove 50g of Rhubarb and Custard">-</button>
@@ -56,7 +57,7 @@
                 <!-- 3. Jelly Snakes -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🐍</div>
-                     <h3>Jelly Snakes</h3>
+                    <h3>Jelly Snakes</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="snakes" aria-label="Remove 50g of Jelly Snakes">-</button>
@@ -68,7 +69,7 @@
                 <!-- 4. Fizzy Cherries -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🍒</div>
-                     <h3>Fizzy Cherries</h3>
+                    <h3>Fizzy Cherries</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="cherries" aria-label="Remove 50g of Fizzy Cherries">-</button>
@@ -80,7 +81,7 @@
                 <!-- 5. Gummy Dummies -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🍭</div>
-                     <h3>Gummy Dummies</h3>
+                    <h3>Gummy Dummies</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="dummies" aria-label="Remove 50g of Gummy Dummies">-</button>
@@ -92,7 +93,7 @@
                 <!-- 6. Hearts -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">💖</div>
-                     <h3>Sweet Hearts</h3>
+                    <h3>Sweet Hearts</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="hearts" aria-label="Remove 50g of Sweet Hearts">-</button>
@@ -104,7 +105,7 @@
                 <!-- 7. Dolphins -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🐬</div>
-                     <h3>Jelly Dolphins</h3>
+                    <h3>Jelly Dolphins</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="dolphins" aria-label="Remove 50g of Jelly Dolphins">-</button>
@@ -116,7 +117,7 @@
                 <!-- 8. Turtles -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🐢</div>
-                     <h3>Gummy Turtles</h3>
+                    <h3>Gummy Turtles</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="turtles" aria-label="Remove 50g of Gummy Turtles">-</button>
@@ -163,13 +164,13 @@
                 <p>Estimated Price: <strong id="total-price">£0.00</strong></p>
                 <button type="button" id="btn-submit-order" class="button">Confirm Mix</button>
                 <button type="button" id="btn-reset-order" class="button" style="background-color: #5141ff; margin-top: 0.5rem;">Reset Box</button>
-                <p id="order-confirmation" style="margin-top: 1rem; font-weight: bold;"></p>
+                <p id="order-confirmation" aria-live="polite" style="margin-top: 1rem; font-weight: bold;"></p>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Sweet & Sprinkle</p>
+        <p>&copy; 2026 Sweet &amp; Sprinkle</p>
     </footer>
 
     <!-- Linking the JavaScript script file at the very bottom so elements load first -->
