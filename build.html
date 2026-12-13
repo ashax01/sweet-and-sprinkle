@@ -2,11 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Customise your pick and mix box at Sweet & Sprinkle">
     <title>Mix Builder | Sweet & Sprinkle</title>
-    <!-- Linking global styling stylesheet -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
     <header>
@@ -20,7 +23,7 @@
     </header>
 
     <main class="builder-container">
-        <!-- Section 1: The Sweet Selection Grid containing all 9 custom varieties -->
+        <!-- Section 1: The Sweet Selection Grid containing all the 9 custom varieties -->
         <section class="sweets-section">
             <h2>Select Your Sweets (50g steps - Max 2,000g)</h2>
             <p id="limit-message" role="alert" style="color: #d6005d; font-weight: bold; min-height: 1.5rem; margin-bottom: 0.75rem;"></p>
@@ -29,7 +32,7 @@
                 <!-- 1. Cola Bottles -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🥤</div>
-                    <h3>Cola Bottles</h3>
+                     <h3>Cola Bottles</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="cola" aria-label="Remove 50g of Cola Bottles">-</button>
@@ -41,7 +44,7 @@
                 <!-- 2. Rhubarb and Custard -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🍬</div>
-                    <h3>Rhubarb & Custard</h3>
+                     <h3>Rhubarb & Custard</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="rhubarb" aria-label="Remove 50g of Rhubarb and Custard">-</button>
@@ -53,7 +56,7 @@
                 <!-- 3. Jelly Snakes -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🐍</div>
-                    <h3>Jelly Snakes</h3>
+                     <h3>Jelly Snakes</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="snakes" aria-label="Remove 50g of Jelly Snakes">-</button>
@@ -65,7 +68,7 @@
                 <!-- 4. Fizzy Cherries -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🍒</div>
-                    <h3>Fizzy Cherries</h3>
+                     <h3>Fizzy Cherries</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="cherries" aria-label="Remove 50g of Fizzy Cherries">-</button>
@@ -77,7 +80,7 @@
                 <!-- 5. Gummy Dummies -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🍭</div>
-                    <h3>Gummy Dummies</h3>
+                     <h3>Gummy Dummies</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="dummies" aria-label="Remove 50g of Gummy Dummies">-</button>
@@ -89,7 +92,7 @@
                 <!-- 6. Hearts -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">💖</div>
-                    <h3>Sweet Hearts</h3>
+                     <h3>Sweet Hearts</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="hearts" aria-label="Remove 50g of Sweet Hearts">-</button>
@@ -101,7 +104,7 @@
                 <!-- 7. Dolphins -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🐬</div>
-                    <h3>Jelly Dolphins</h3>
+                     <h3>Jelly Dolphins</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="dolphins" aria-label="Remove 50g of Jelly Dolphins">-</button>
@@ -113,7 +116,7 @@
                 <!-- 8. Turtles -->
                 <div class="sweet-card">
                     <div class="sweet-icon" aria-hidden="true">🐢</div>
-                    <h3>Gummy Turtles</h3>
+                     <h3>Gummy Turtles</h3>
                     <p class="sweet-price">£4.00 per 300g</p>
                     <div class="quantity-controls">
                         <button type="button" class="btn-qty minus" data-sweet="turtles" aria-label="Remove 50g of Gummy Turtles">-</button>

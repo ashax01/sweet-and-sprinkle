@@ -1,12 +1,13 @@
 /* Custom variables for the specific color theme */
 :root {
-    --brand-pink: #ff006f;       /* Vivid raspberry pink */
+    --brand-pink: #d6005d;       /* Accessible raspberry pink (4.58:1 contrast on  white) */
     --accent-blue: #5141ff;      /* Electric purple blue */
     --dark-text: #1a252f;        /* High-contrast dark charcoal for clear reading */
     --light-bg: #fbfbfe;         /* Soft, bright off-white background */
     --white: #ffffff;
     --card-shadow: 0 4px 10px rgba(81, 65, 255, 0.08); /* Subtle blue tint shadow */
 }
+
 
 /* Clear default browser spacing bugs */
 * {
@@ -16,11 +17,18 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Nunito', sans-serif;
     background-color: var(--light-bg);
     color: var(--dark-text);
     line-height: 1.6;
 }
+
+h1, h2, h3, nav .logo {
+    font-family: 'Fredoka', sans-serif;
+    letter-spacing: 0.3px;
+}
+
+
 
 /* Main sticky top header menu */
 header {
@@ -80,27 +88,28 @@ nav .nav-links a:hover {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
+
 .eyebrow {
     font-size: 0.9rem;
     letter-spacing: 2px;
-    color: var(--accent-blue); /* Highlights the subheader text in blue */
+    color: var(--accent-blue); /* Highlights the subheader texts in blue */
     font-weight: bold;
     margin-bottom: 1rem;
 }
 
-.hero-card h1 {
-    font-size: 3.2rem;
-    margin-bottom: 1.5rem;
-     color: var(--dark-text);
+.hero-description b {
+    color: var(--accent-blue);
+
 }
+
 
 .hero-description {
     margin-bottom: 20px;
 }
 
-/* Global rounded action buttons used across both pages */
+/* Global rounded action buttons used across both of pages */
 .button {
-    display: inline-block;
+      display: inline-block;
     background-color: var(--brand-pink); /* Primary button background */
     color: var(--white);
     padding: 0.9rem 2.2rem;
@@ -111,6 +120,8 @@ nav .nav-links a:hover {
     cursor: pointer;
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
+
+
 
 .button:hover {
     background-color: #d6005d; /* Darkens the pink slightly on hover */
@@ -142,6 +153,7 @@ nav .nav-links a:hover {
     box-shadow: var(--card-shadow);
     border: 1px solid rgba(81, 65, 255, 0.05);
 }
+
 
 .sweet-icon {
     font-size: 3rem;
@@ -186,6 +198,7 @@ nav .nav-links a:hover {
     min-width: 50px;
 }
 
+
 /* Checkout summary card dashboard panel */
 .summary-sidebar {
     background-color: var(--white);
@@ -217,7 +230,8 @@ footer {
     border-top: 1px solid #eee;
 }
 
-/* Mobile fluid scaling rule to stack panels vertically on phones */
+
+/* Mobile fluid scaling rule  stack panels vertically on phones */
 @media (max-width: 768px) {
     .builder-container {
         grid-template-columns: 1fr; 
@@ -236,7 +250,7 @@ input:focus-visible {
 
 
 
-/* Mobile layout improvements: clean navbar, compact hero title, and 3x3 sweet grid user friendly.*/
+/* Mobile layout improvement ;clean navbar, compact hero title, and 3x3 sweet grid user friendly.*/
 @media (max-width: 600px) {
     nav {
         flex-direction: column;
@@ -275,6 +289,7 @@ input:focus-visible {
         margin-bottom: 1rem;
     }
 
+
     .builder-container {
         padding: 0 0.75rem;
         margin: 1.25rem auto;
@@ -291,6 +306,7 @@ input:focus-visible {
         border-radius: 10px;
     }
 
+
     .sweet-icon {
         width: 44px;
         height: 44px;
@@ -305,9 +321,11 @@ input:focus-visible {
         margin-bottom: 0.25rem;
     }
 
+
     .sweet-price {
         font-size: 0.68rem;
     }
+
 
     .quantity-controls {
         margin-top: 0.5rem;
@@ -320,8 +338,133 @@ input:focus-visible {
         font-size: 1rem;
     }
 
+
+
     .qty-display {
         font-size: 0.75rem;
         min-width: 32px;
     }
+}
+
+
+
+/* Homepage Pre-Order Occasion  & Event  section */
+.occasions-section {
+    background: linear-gradient(180deg, #fff0f6 0%, #f4f2ff 100%);
+    padding: 3.5rem 1.5rem 3rem 1.5rem;
+    border-top: 3px solid rgba(255, 0, 111, 0.12);
+    text-align: center;
+}
+
+.occasions-container {
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+
+.occasions-section h2 {
+    font-size: 2rem;
+    color: var(--dark-text);
+    margin-bottom: 0.6rem;
+}
+
+
+.occasions-intro {
+    color: #4a5568;
+    max-width: 620px;
+    margin: 0 auto 2.25rem auto;
+}
+
+.occasions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.75rem;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.occasion-card {
+    background-color: var(--white);
+     border-radius: 16px 24px 18px 22px;
+    padding: 2rem 1.75rem;
+    border: 2px solid rgba(255, 0, 111, 0.16);
+    border-top: 6px solid var(--brand-pink);
+    box-shadow: 4px 6px 0px rgba(255, 0, 111, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.occasion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 6px 10px 0px rgba(81, 65, 255, 0.16);
+}
+
+.occasion-card:nth-child(2) {
+    border-color: rgba(81, 65, 255, 0.18);
+    border-top-color: var(--accent-blue);
+    box-shadow: 4px 6px 0px rgba(81, 65, 255, 0.12);
+}
+
+.occasion-icon {
+    font-size: 2.1rem;
+    background-color: #fff0f6;
+    width: 54px;
+    height: 54px;
+     line-height: 54px;
+    text-align: center;
+    border-radius: 50%;
+    margin-bottom: 0.75rem;
+}
+
+.occasion-card:nth-child(2) .occasion-icon {
+    background-color: #eeecff;
+}
+
+.occasion-card h3 {
+    font-size: 1.3rem;
+    color: var(--dark-text);
+    margin-bottom: 0.25rem;
+}
+
+.occasion-subtext {
+    font-size: 0.9rem;
+    color: var(--brand-pink);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+
+.occasion-card:nth-child(2) .occasion-subtext {
+    color: var(--accent-blue);
+}
+
+.occasion-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px dashed #e6e6f0;
+    font-size: 0.96rem;
+}
+
+.occasion-list li:last-child {
+    border-bottom: none;
+}
+
+.price-pill,
+.occasion-list li strong {
+    background-color: #fff0f6;
+    color: #b8004f;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 50px;
+    white-space: nowrap;
+}
+
+
+.occasion-card:nth-child(2) .price-pill,
+.occasion-card:nth-child(2) .occasion-list li strong {
+    background-color: #eeecff;
+    color: var(--accent-blue);
 }
