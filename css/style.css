@@ -24,10 +24,11 @@ body {
 }
 
 h1, h2, h3, nav .logo {
-    font-family: 'Fredoka', sans-serif;
-    font-weight: 900;
-    letter-spacing: 0.2px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.3px;
 }
+
 
 
 
@@ -46,7 +47,7 @@ nav {
     align-items: center;
     max-width: 1200px;
     margin: 0 auto;
-     padding: 1.2rem 2rem;
+    padding: 1.2rem 2rem;
 }
 
 nav .logo {
@@ -93,13 +94,14 @@ nav .nav-links a:hover {
 .eyebrow {
     font-size: 0.9rem;
     color: var(--accent-blue); /* Highlights the subheader texts in blue */
-    font-weight: 800;
+    font-weight: 700;
+    letter-spacing: -1px;
     margin-bottom: 1rem;
 }
 
 .hero-card h1 {
     font-size: 3.2rem; 
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.15;
     margin-bottom: 1.5rem;
     color: var(--brand-pink);
@@ -107,8 +109,8 @@ nav .nav-links a:hover {
 
 
 .hero-description b {
-     font-weight: 800;
-    color: var(--accent-blue);
+font-weight: 700;
+color: var(--accent-blue);
 
 }
 
