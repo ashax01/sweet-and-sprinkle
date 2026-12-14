@@ -50,6 +50,24 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
   * `#1a252f` (Dark Charcoal) – Used for body copy to maintain high contrast and readability against the `#fbfbfe` off-white background creating the flexibility for all.
 * **Responsive Layout:** Built with CSS Grid (`grid-template-columns: 2fr 1fr`) on desktop, automatically stacking into a single column below `768px` for mobile screens.
 
+### Wireframes
+Before building the site properly, I made basic low-fidelity wireframes in Figma for both desktop and mobile screens to plan out where everything would sit:
+
+* **Home Page (Desktop & Mobile):**
+  ![Home Desktop Wireframe](images/home-wireframe.png)
+  ![Home Mobile Wireframe](images/home-mobile-wireframe.png)
+* **Mix Builder Page (Desktop & Mobile):**
+  ![Builder Desktop Wireframe](images/builder-wireframe.png)
+  ![Builder Mobile Wireframe](images/builder-mobile-wireframe.png)
+
+
+**Changes Made From Initial Wireframes:**
+* Switched the mobile sweet cards from one big stacked list into a compact `3x3` grid after testing on mobile view so people don't have to scroll ages to pick sweets.
+* Added an Occasion Gifts & Event Candy Carts section underneath the homepage welcome card fill the space nicely , show off, bring attention to party/event orders.
+* Changed the fonts to Google Fonts (`Poppins` and `Nunito`) and deepened the pink shade to `#d6005d` after DevTools flagged low contrast.
+
+
+
 ## Technologies Used
 
 * **HTML5:** Semantic structure (`header`, `nav`, `main`, `section`, `footer`) and custom `data-sweet` attributes.
@@ -106,6 +124,7 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
    * **Fix:** Darkened `--brand-pink` in `:root`  `#d6005d` (`4.58:1` contrast ratio) and updated `.price-pill` text to `#b8004f` to meet WCAG AA accessibility standards.
 
 
+
 ## Deployment
 
 ### Deploying to GitHub Pages
@@ -117,6 +136,7 @@ Sweet & Sprinkle is a responsive, interactive online pick 'n' mix sweet shop bui
 ### Running Locally in VS Code
 1. Clone or download the repository and open the folder in Visual Studio Code.
 2. Right-click `index.html` and select **Open with Live Server** to preview the site locally and see if any bugs.
+
 
 
 ## Credits & Acknowledgements
