@@ -95,6 +95,8 @@ Before building the site properly, I made basic low-fidelity wireframes in Figma
  Updated the `@media (max-width: 600px)` rules to stack the navbar cleanly and display a compact `3x3` sweet selection grid.
 * **Google Fonts Stylesheet URL & Duplicate `</head>` Tag:** Fixed an incomplete Google Fonts `<link>` path that prevented `Poppins` and `Nunito` from loading on mobile browsers, and removed a duplicate closing `</head>` tag for `index.html`.
 * **Mobile Browser CSS Caching on GitHub Pages:** Verified live stylesheet updates after pushing to GitHub Pages by testing with cache-busting query strings (`?v=...`) and private browsing tabs.
+* **Root File Structure (`404.html` & `README.md`):** Noticed `404.html` and `README.md` were accidentally placed inside subfolders (`404.html/404.html` and `README.md/README.md`), preventing GitHub Pages from serving the custom 404.htl page and displaying the README on the repository homepage. Moved both files to the root directory and updated relative image paths.
+
 
 
 
@@ -118,7 +120,7 @@ Before building the site properly, I made basic low-fidelity wireframes in Figma
 
 * **W3C HTML & CSS Validators:** Checked `index.html`, `build.html`, and `css/style.css` for valid syntax and proper tag nesting.
 * **JavaScript (JSHint):** Checked `js/script.js` with ES6 enabled; zero critical errors found.
-* **Chrome Lighthouse Audit:** Checked Performance, Accessibility, Best Practices, and SEO across desktop and mobile views (high contrast `#1a252f` text and semantic landmarks ensure strong accessibility).
+* **Chrome Lighthouse Audit:** Checked Performance, Accessibility, Best Practices , and SEO across desktop and mobile views (high contrast `#1a252f` text and semantic landmarks ensure strong accessibility).
 **WCAG AA Colour Contrast Warnings**
    * **Issue:** Chrome DevTools Lighthouse/Issues flagged insufficient contrast (`3.83:1`) for the original bright raspberry pink (`#ff006f`) on white backgrounds and on `.price-pill` badges (`3.47:1`).
    * **Fix:** Darkened `--brand-pink` in `:root`  `#d6005d` (`4.58:1` contrast ratio) and updated `.price-pill` text to `#b8004f` to meet WCAG AA accessibility standards.
