@@ -147,5 +147,9 @@ Before building the site properly, I made basic low-fidelity wireframes in Figma
 * **W3Schools & MDN Web Docs:** Reference documentation for CSS Grid, Flexbox, media queries, and JavaScript event listeners.
 * **Stack Overflow:** Community troubleshooting examples for CSS grid alignment and DOM event handling.
 * **AI Study Tools:** Used as learning aid to clarify JavaScript concepts and help debug layout and pricing logic issues.
+* **Images & Media:** Hero pick-and-mix sweet imagery sourced from [Unsplash](https://images.unsplash.com/photo-1576712967455-c8d22580e9be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D) (free Unsplash licence).
+* **Icons & Symbols:** Standard Unicode emoji characters used for sweet card icons. 
+
+
 
  
