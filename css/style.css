@@ -392,6 +392,10 @@ input:focus-visible {
     text-align: left;
 }
 
+
+/* Card hover lift transition
+   Credit: Transition syntax referenced from W3Schools CSS Transitions
+   Source: https://w3schools.com */
 .occasion-card {
     background-color: var(--white);
      border-radius: 16px 24px 18px 22px;
@@ -401,7 +405,9 @@ input:focus-visible {
     box-shadow: 4px 6px 0px rgba(255, 0, 111, 0.12);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
+/* Card hover lift transition
+   Credit: Transition syntax referenced from W3Schools CSS Transitions
+   Source: https://w3schools.com */
 .occasion-card:hover {
     transform: translateY(-5px);
     box-shadow: 6px 10px 0px rgba(81, 65, 255, 0.16);
